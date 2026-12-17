@@ -1,6 +1,6 @@
 Ejercicios de CSS
 
-¿Qué es este proyecto?
+Descripcion:
 Aquí guardo los ejercicios que he practicado para aprender y mejorar mis habilidades con CSS, desde estilos básicos hasta diseño de páginas.
 
  Tecnologías usadas
